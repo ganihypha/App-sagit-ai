@@ -1,0 +1,652 @@
+// Data destinasi wisata Barlingmascakeb (Banjarnegara, Purbalingga, Banyumas, Cilacap, Kebumen)
+// Sumber: Deep Research Report 2026
+
+export interface Destination {
+  id: string
+  name: string
+  category: 'pantai' | 'gunung' | 'kota' | 'kuliner'
+  region: 'Banyumas' | 'Cilacap' | 'Purbalingga' | 'Banjarnegara' | 'Kebumen'
+  tagline: string
+  description: string
+  ticket?: string
+  hours?: string
+  highlights: string[]
+  image: string
+  trending?: boolean
+  hiddenGem?: boolean
+}
+
+export const destinations: Destination[] = [
+  // ================ PANTAI ================
+  {
+    id: 'teluk-penyu',
+    name: 'Pantai Teluk Penyu',
+    category: 'pantai',
+    region: 'Cilacap',
+    tagline: 'Sang Ikon Kota Bercahaya',
+    description:
+      'Destinasi pesisir paling legendaris di Cilacap. Membentang lebih dari 5 km dengan luas 14 hektare, menyajikan pemandangan langsung Pulau Nusakambangan, kapal tanker, serta kilang Pertamina. Spot favorit untuk berperahu, berburu kerang, dan menikmati seafood segar saat sunset.',
+    ticket: 'Rp5.000 – Rp10.000',
+    hours: '24 jam',
+    highlights: ['Sunset epic', 'Seafood segar', 'Sewa perahu ke Nusakambangan 10–15 menit', 'Spot foto ikonik'],
+    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=80',
+  },
+  {
+    id: 'widarapayung',
+    name: 'Pantai Widarapayung',
+    category: 'pantai',
+    region: 'Cilacap',
+    tagline: 'Surga Peselancar Pemula',
+    description:
+      'Berkembang pesat di Kecamatan Binangun, Cilacap. Ombak stabil sangat cocok untuk surfing pemula. Ikon barunya adalah tugu "PIW – From Cilacap to the World" yang kini jadi spot foto wajib.',
+    ticket: 'Rp10.000',
+    hours: '06.00 – 18.00',
+    highlights: ['Ombak surfing pemula', 'Tugu PIW ikonik', 'Pasir luas', 'Warung seafood'],
+    image: 'https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=1200&q=80',
+    trending: true,
+  },
+  {
+    id: 'sodong',
+    name: 'Pantai Sodong',
+    category: 'pantai',
+    region: 'Cilacap',
+    tagline: 'Hutan Cemara di Bibir Samudra',
+    description:
+      'Pantai eksotis di Dusun Karangbenda, Adipala. Kombinasi tebing menjulang, hutan cemara, dan pasir asri. Hanya 6 km dari pusat Adipala, dekat dengan Gunung Srandil sebagai destinasi spiritual.',
+    ticket: 'Rp7.500',
+    hours: '06.00 – 18.00',
+    highlights: ['Hutan cemara', 'Tebing menjulang', 'Dekat Gunung Srandil', 'Fasilitas tertata'],
+    image: 'https://images.unsplash.com/photo-1505228395891-9a51e7e86bf6?w=1200&q=80',
+  },
+  {
+    id: 'karang-pandan',
+    name: 'Pantai Karang Pandan',
+    category: 'pantai',
+    region: 'Cilacap',
+    tagline: 'Pasir Putih di Pulau Nusakambangan',
+    description:
+      'Pantai sepanjang 150 meter di Pulau Nusakambangan dengan perpaduan hutan tropis, pasir putih, dan pecahan terumbu karang. Bagian dari rute tur Nusakambangan dari Teluk Penyu.',
+    ticket: 'Termasuk paket tur perahu',
+    hours: '08.00 – 16.00',
+    highlights: ['Pasir putih', 'Pecahan karang khas', 'Hutan tropis', 'Sepi & alami'],
+    image: 'https://images.unsplash.com/photo-1473116763249-2faaef81ccda?w=1200&q=80',
+    hiddenGem: true,
+  },
+  {
+    id: 'kemiren',
+    name: 'Pantai Kemiren',
+    category: 'pantai',
+    region: 'Cilacap',
+    tagline: 'Bintang Baru di Tengah Kota',
+    description:
+      'Destinasi pantai terbaru Cilacap di Jalan Lingkar Selatan, Cilacap Selatan. Hanya 1 km dari pusat kota dengan penataan rapi dan modern. Trending 2026.',
+    ticket: 'Rp5.000',
+    hours: '06.00 – 21.00',
+    highlights: ['1 km dari pusat kota', 'Penataan modern', 'Pas untuk sore hari', 'Spot foto baru'],
+    image: 'https://images.unsplash.com/photo-1519046904884-53103b34b206?w=1200&q=80',
+    trending: true,
+  },
+  {
+    id: 'nusakambangan',
+    name: 'Pulau Nusakambangan',
+    category: 'pantai',
+    region: 'Cilacap',
+    tagline: 'Pulau Bui yang Menyimpan Keindahan',
+    description:
+      'Pulau penjara legendaris yang ternyata menyimpan keindahan tersembunyi. Akses termudah dengan menyewa perahu dari Pantai Teluk Penyu. Dapat dijelajahi pantai sepi (Pasir Putih, Permisan, Karang Bandung), benteng kolonial, hingga trekking hutan tropis.',
+    ticket: 'Sewa perahu Rp25.000–Rp50.000/orang',
+    hours: '08.00 – 16.00',
+    highlights: ['Benteng Karangbolong', 'Pantai Pasir Putih & Permisan', 'Hutan tropis', 'Sejarah kolonial Belanda'],
+    image: 'https://images.unsplash.com/photo-1468413253725-0d5181091126?w=1200&q=80',
+  },
+  {
+    id: 'benteng-pendem',
+    name: 'Benteng Pendem',
+    category: 'pantai',
+    region: 'Cilacap',
+    tagline: 'Saksi Bisu Perang Hindia Belanda',
+    description:
+      'Benteng abad ke-19 di pesisir Teluk Penyu (Kustbatterij op de Lantong te Tjilatjap). Sebagian tersembunyi di bawah tanah. Cerita rakyat menyebut adanya jalan rahasia menuju Nusakambangan.',
+    ticket: 'Rp10.000',
+    hours: '08.00 – 17.00',
+    highlights: ['Sejarah kolonial', 'Lorong bawah tanah', 'Spot fotografi heritage', 'Dekat Teluk Penyu'],
+    image: 'https://images.unsplash.com/photo-1564507592333-c60657eea523?w=1200&q=80',
+  },
+  {
+    id: 'menganti',
+    name: 'Pantai Menganti',
+    category: 'pantai',
+    region: 'Kebumen',
+    tagline: 'Tanjung New Zealand-nya Jawa Tengah',
+    description:
+      'Salah satu pantai terindah di Jawa Tengah, di Desa Karangduwur, Kecamatan Ayah. Perbukitan hijau khas pesisir New Zealand mengelilingi pantai yang menghadap Samudra Hindia. Spot favorit sunset.',
+    ticket: 'Rp20.000 – Rp25.000 (incl. parkir, shuttle, asuransi)',
+    hours: '06.00 – 18.00',
+    highlights: ['Tebing hijau a la New Zealand', 'Sunset legendaris', 'Mercusuar', 'Dermaga warna-warni'],
+    image: 'https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=1200&q=80',
+    trending: true,
+  },
+
+  // ================ GUNUNG / ALAM ================
+  {
+    id: 'baturraden',
+    name: 'Lokawisata Baturraden',
+    category: 'gunung',
+    region: 'Banyumas',
+    tagline: 'Jantung Wisata Banyumas',
+    description:
+      'Destinasi unggulan Kabupaten Banyumas di lereng selatan Gunung Slamet (640 mdpl). Tiket sudah mencakup waterpark, kolam renang, spot foto, Sendang Mulya, dan pemandian air hangat belerang.',
+    ticket: 'Rp20.000 (weekday) – Rp25.000 (weekend)',
+    hours: '08.00 – 17.00',
+    highlights: ['Pemandian air panas belerang', 'Pancuran 7', 'Teater Alam Foxer', 'Terapi ikan'],
+    image: 'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&q=80',
+  },
+  {
+    id: 'curug-cipendok',
+    name: 'Curug Cipendok',
+    category: 'gunung',
+    region: 'Banyumas',
+    tagline: 'Curug Tertinggi Banyumas (90 m)',
+    description:
+      'Curug tertinggi di Banyumas, peringkat ke-3 di Jawa Tengah dan ke-17 di Indonesia. Trek relatif mudah dengan view Gunung Slamet yang spektakuler.',
+    ticket: 'Rp15.000',
+    hours: '07.00 – 16.00',
+    highlights: ['Tinggi >90 meter', 'Trek mudah', 'View Gunung Slamet', 'Hutan pinus'],
+    image: 'https://images.unsplash.com/photo-1508253578933-20b529302151?w=1200&q=80',
+  },
+  {
+    id: 'curug-telu',
+    name: 'Curug Telu',
+    category: 'gunung',
+    region: 'Banyumas',
+    tagline: 'Tiga Air Terjun Satu Tiket',
+    description:
+      'Komplek tiga air terjun di Karangsalam yang bisa dikunjungi dengan satu tiket. Berdekatan dengan Curug Ramun yang viral di kalangan wisatawan healing. Trek ringan ramah segala usia.',
+    ticket: 'Rp5.000 + parkir Rp2.000',
+    hours: '07.00 – 17.00',
+    highlights: ['3 curug 1 tiket', 'Trek ringan', 'Dekat Curug Ramun', 'Cocok keluarga'],
+    image: 'https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=1200&q=80',
+  },
+  {
+    id: 'curug-jenggala',
+    name: 'Curug Jenggala',
+    category: 'gunung',
+    region: 'Banyumas',
+    tagline: '#1 Atraksi Banyumas Tripadvisor 2026',
+    description:
+      'Tiga air terjun jatuh berdampingan di Kalipagu — lanskap ikonik. Tiket Rp15.000 sudah mencakup akses ke 5 curug di kawasan Kalipagu. Hanya 14,2 km dari pusat Purwokerto.',
+    ticket: 'Rp15.000 (akses 5 curug)',
+    hours: '07.30 – 16.00',
+    highlights: ['3 air terjun berdampingan', '5 curug 1 tiket', '28 menit dari Purwokerto', '#1 Tripadvisor 2026'],
+    image: 'https://images.unsplash.com/photo-1467890947394-8171244e5410?w=1200&q=80',
+    trending: true,
+  },
+  {
+    id: 'telaga-sunyi',
+    name: 'Telaga Sunyi',
+    category: 'gunung',
+    region: 'Banyumas',
+    tagline: 'Kolam Biru Tersembunyi Baturraden',
+    description:
+      'Kolam alami berwarna biru-hijau jernih dikelilingi rerimbunan pohon. Pelarian favorit dari hiruk-pikuk Lokawisata Baturraden.',
+    ticket: 'Rp10.000 – Rp15.000',
+    hours: '08.00 – 16.00',
+    highlights: ['Air biru jernih', 'Suasana sunyi', 'Spot healing', 'Dekat Baturraden'],
+    image: 'https://images.unsplash.com/photo-1439066615861-d1af74d74000?w=1200&q=80',
+    hiddenGem: true,
+  },
+  {
+    id: 'gunung-slamet',
+    name: 'Gunung Slamet via Bambangan',
+    category: 'gunung',
+    region: 'Purbalingga',
+    tagline: 'Atap Jawa Tengah (3.428 mdpl)',
+    description:
+      'Jalur pendakian Gunung Slamet paling populer dari Bambangan, Purbalingga. Trek ±7 km dengan waktu naik 8–12 jam dan turun 5–7 jam. Klasifikasi: menantang.',
+    ticket: 'Reservasi basecamp Bambangan',
+    hours: 'Pendakian 24 jam (cek status resmi)',
+    highlights: ['Puncak 3.428 mdpl', '7 km trek', 'View Samudra Pasir', 'Edelweiss'],
+    image: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200&q=80',
+  },
+  {
+    id: 'owabong',
+    name: 'Owabong Waterpark',
+    category: 'gunung',
+    region: 'Purbalingga',
+    tagline: 'Waterboom Terbesar Barlingmascakeb',
+    description:
+      'Waterpark terbesar se-Barlingmascakeb dengan water slide setinggi 14 meter dan kolam ombak buatan. Cocok untuk wisata keluarga.',
+    ticket: 'Rp25.000 (weekday) – Rp35.000 (weekend)',
+    hours: '07.00 – 18.00',
+    highlights: ['Water slide 14 meter', 'Kolam ombak buatan', 'Aneka kolam', 'Foodcourt'],
+    image: 'https://images.unsplash.com/photo-1530549387789-4c1017266635?w=1200&q=80',
+  },
+  {
+    id: 'goa-lawa',
+    name: 'Goa Lawa (Golaga)',
+    category: 'gunung',
+    region: 'Purbalingga',
+    tagline: 'Goa Vulkanik di Lereng Slamet',
+    description:
+      'Goa di lereng Gunung Slamet dengan luas 11,5 hektare dan suasana pegunungan sejuk. Dikelola di bawah manajemen yang sama dengan Owabong.',
+    ticket: 'Rp25.000',
+    hours: '08.00 – 16.00',
+    highlights: ['Goa vulkanik unik', 'Suasana sejuk', 'Lampu warna-warni', 'Trekking goa'],
+    image: 'https://images.unsplash.com/photo-1502780402662-acc01917c4e3?w=1200&q=80',
+  },
+  {
+    id: 'sanggaluri',
+    name: 'Sanggaluri Park',
+    category: 'gunung',
+    region: 'Purbalingga',
+    tagline: 'Wisata Edukasi Lengkap Purbalingga',
+    description:
+      'Taman edukasi dengan zona reptil, museum uang, kolam renang, miniatur dunia, 4D Theatre, sirkuit ATV, paintball, hingga foodcourt.',
+    ticket: 'Rp30.000',
+    hours: '08.00 – 17.00',
+    highlights: ['Zona reptil', 'Museum uang', 'Miniatur dunia', '4D Theatre & ATV'],
+    image: 'https://images.unsplash.com/photo-1551269901-5c5e14c25df7?w=1200&q=80',
+  },
+  {
+    id: 'dieng',
+    name: 'Dataran Tinggi Dieng',
+    category: 'gunung',
+    region: 'Banjarnegara',
+    tagline: 'Negeri di Atas Awan',
+    description:
+      'Cermin "Negeri di Atas Awan" di Banjarnegara. Mencakup Telaga Warna, Kawah Sikidang, Candi Arjuna, Bukit Sikunir (sunrise terbaik se-Asia Tenggara), Puncak Gunung Prau, dan Curug Sirawe.',
+    ticket: 'Mulai Rp10.000 per spot',
+    hours: '03.00 (sunrise) – 17.00',
+    highlights: ['Sunrise Sikunir', 'Telaga Warna', 'Kawah Sikidang', 'Candi Arjuna'],
+    image: 'https://images.unsplash.com/photo-1604608672516-f1b9b1d6fa3a?w=1200&q=80',
+    trending: true,
+  },
+  {
+    id: 'curug-sikopel',
+    name: 'Curug Sikopel',
+    category: 'gunung',
+    region: 'Banjarnegara',
+    tagline: 'Permata Tersembunyi 70 Meter',
+    description:
+      'Curug setinggi 70 meter dengan kolam alami sedalam 10 meter di Desa Babadan, Pagentan. Perlu menuruni ±1.000 anak tangga untuk mencapainya.',
+    ticket: 'Rp10.000',
+    hours: '07.00 – 16.00',
+    highlights: ['Tinggi 70 meter', 'Kolam alami 10 m', '1.000 anak tangga', 'Sangat sepi & alami'],
+    image: 'https://images.unsplash.com/photo-1437482078695-73f5ca6c96e2?w=1200&q=80',
+    hiddenGem: true,
+  },
+  {
+    id: 'arung-jeram-serayu',
+    name: 'Arung Jeram Sungai Serayu',
+    category: 'gunung',
+    region: 'Banjarnegara',
+    tagline: 'Salah Satu Rafting Terbaik Jawa',
+    description:
+      'Salah satu jalur arung jeram terbaik di Jawa. Sering dikemas dalam paket gabungan Rafting Serayu + Tour Dieng dua hari satu malam.',
+    ticket: 'Paket mulai Rp350.000',
+    hours: 'By appointment',
+    highlights: ['Jeram standar internasional', 'Paket combo Dieng', 'Setengah hari / full', 'Cocok pemula–pro'],
+    image: 'https://images.unsplash.com/photo-1530866495561-507c9faab2ed?w=1200&q=80',
+  },
+  {
+    id: 'goa-jatijajar',
+    name: 'Goa Jatijajar',
+    category: 'gunung',
+    region: 'Kebumen',
+    tagline: 'Wisata Sejuta Pesona',
+    description:
+      'Goa kapur ikonik Kebumen dengan tagline "Wisata Sejuta Pesona". Bagian dari Geopark Karangsambung–Karangbolong. 30 menit dari Gombong.',
+    ticket: 'Rp15.500 (weekday) – Rp20.500 (weekend)',
+    hours: '08.00 – 17.00',
+    highlights: ['Stalagtit & stalagmit', 'Diorama legenda', 'Sungai bawah tanah', 'Geopark UNESCO'],
+    image: 'https://images.unsplash.com/photo-1517457373958-b7bdd4587205?w=1200&q=80',
+  },
+  {
+    id: 'goa-petruk',
+    name: 'Goa Petruk',
+    category: 'gunung',
+    region: 'Kebumen',
+    tagline: 'Karst Kawasan Gombong Selatan',
+    description:
+      'Goa karst di Dukuh Mandayana, Desa Candirenggo, Kecamatan Ayah. Panjang total ±2 km dengan jelajah 100–664 meter. Destinasi minat khusus dalam Geopark Karangsambung–Karangbolong.',
+    ticket: 'Rp10.000',
+    hours: '08.00 – 16.00',
+    highlights: ['Karst alami', 'Stalagmit raksasa', '2 km panjang goa', 'Geopark Karangbolong'],
+    image: 'https://images.unsplash.com/photo-1499242611767-cf8b9be02854?w=1200&q=80',
+    hiddenGem: true,
+  },
+
+  // ================ KOTA ================
+  {
+    id: 'purwokerto',
+    name: 'Pusat Kota Purwokerto',
+    category: 'kota',
+    region: 'Banyumas',
+    tagline: 'Kota Paling Nyaman di Jawa',
+    description:
+      'Purwokerto dijuluki salah satu kota paling nyaman di Jawa. Suhu adem khas lereng Slamet, kuliner murah, dan akses ringkas ke Baturraden. Spot wajib: Menara Teratai (menara tertinggi Banyumas) dan Rita Super Mall.',
+    ticket: 'Gratis',
+    hours: '24 jam',
+    highlights: ['Menara Teratai', 'Rita Super Mall', 'Kuliner kaki lima', 'Suhu adem'],
+    image: 'https://images.unsplash.com/photo-1565967511849-76a60a516170?w=1200&q=80',
+  },
+  {
+    id: 'taman-andhang',
+    name: 'Taman Andhang Pangrenan',
+    category: 'kota',
+    region: 'Banyumas',
+    tagline: 'Ruang Hijau Keluarga di Tengah Kota',
+    description:
+      'Taman kota dengan fasilitas rekreasi keluarga sekaligus ruang terbuka hijau yang sejuk di tengah Purwokerto. Ideal untuk piknik sore, jajanan kaki lima, dan permainan anak.',
+    ticket: 'Gratis',
+    hours: '06.00 – 22.00',
+    highlights: ['Taman kota luas', 'Wahana anak', 'Jajanan kaki lima', 'Spot piknik'],
+    image: 'https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=1200&q=80',
+  },
+  {
+    id: 'museum-bri',
+    name: 'Museum BRI Purwokerto',
+    category: 'kota',
+    region: 'Banyumas',
+    tagline: 'Wisata Edukasi Sejarah Perbankan',
+    description:
+      'Museum di Jalan Bank, Purwokerto, mengabadikan jejak Aria Wiriatmaja sebagai pendiri BRI. Setelah revitalisasi, hadir dengan nuansa modern, lengkap diorama dan koleksi mata uang lintas zaman.',
+    ticket: 'Gratis',
+    hours: 'Senin – Jumat, 09.00 – 16.00',
+    highlights: ['Diorama Aria Wiriatmaja', 'Koleksi mata uang', 'Edukasi perbankan', 'Bangunan heritage'],
+    image: 'https://images.unsplash.com/photo-1518998053901-5348d3961a04?w=1200&q=80',
+  },
+  {
+    id: 'small-world',
+    name: 'New Small World',
+    category: 'kota',
+    region: 'Banyumas',
+    tagline: 'Keliling Dunia dalam Sehari',
+    description:
+      'Miniatur landmark dunia (Menara Eiffel, Big Ben, Patung Liberty, dll.) di Jalan Raya Baturraden Barat. Edukatif untuk keluarga, dilengkapi sewa baju kimono/hanbok dan ATV.',
+    ticket: 'Rp20.000 – Rp25.000',
+    hours: '08.00 – 17.00',
+    highlights: ['Miniatur landmark dunia', 'Sewa kimono/hanbok', 'Sewa ATV', 'Spot foto keluarga'],
+    image: 'https://images.unsplash.com/photo-1431274172761-fca41d930114?w=1200&q=80',
+  },
+  {
+    id: 'desa-ketenger',
+    name: 'Desa Wisata Ketenger',
+    category: 'kota',
+    region: 'Banyumas',
+    tagline: 'Swiss-nya Indonesia',
+    description:
+      'Desa wisata di Kecamatan Baturraden dijuluki "Swiss-nya Indonesia" karena perbukitan hijau dan udara sejuk khas pedesaan. Di Dusun Kalipagu terdapat hidden gem Bhumi Bambu dan Curug Ramun.',
+    ticket: 'Tiket per spot Rp5.000–Rp10.000',
+    hours: '07.00 – 17.00',
+    highlights: ['Hamparan hijau perbukitan', 'Bhumi Bambu', 'Curug Ramun trek 5 menit', 'Homestay otentik'],
+    image: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1200&q=80',
+    hiddenGem: true,
+  },
+  {
+    id: 'goa-maria-kaliori',
+    name: 'Goa Maria Kaliori',
+    category: 'kota',
+    region: 'Banyumas',
+    tagline: 'Wisata Religi Lintas Iman',
+    description:
+      'Salah satu destinasi ziarah lintas iman terkemuka di Banyumas. Masuk peringkat puncak atraksi Banyumas versi Tripadvisor 2026 bersama Boen Tek Bio Temple.',
+    ticket: 'Donasi sukarela',
+    hours: '06.00 – 18.00',
+    highlights: ['Tempat ziarah', 'Suasana tenang', 'Kompleks luas', 'Lintas iman'],
+    image: 'https://images.unsplash.com/photo-1542640244-7e672d6cef4e?w=1200&q=80',
+  },
+  {
+    id: 'dieng-culture-fest',
+    name: 'Dieng Culture Festival 2026',
+    category: 'kota',
+    region: 'Banjarnegara',
+    tagline: 'Top Karisma Event Nusantara',
+    description:
+      'Festival budaya berkelas nasional, dijadwalkan 28–30 Agustus 2026 di Komplek Candi Arjuna, Dieng. Highlight: ritual sakral pemotongan rambut anak gimbal, Orchestra Symphony Dieng, dan jazz di atas awan.',
+    ticket: 'Tiket festival mulai Rp350.000',
+    hours: '28 – 30 Agustus 2026',
+    highlights: ['Ritual anak gimbal', 'Jazz Atas Awan', 'Orchestra Symphony', 'Top KEN Nusantara'],
+    image: 'https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=1200&q=80',
+    trending: true,
+  },
+
+  // ================ KULINER ================
+  {
+    id: 'mendoan',
+    name: 'Mendoan',
+    category: 'kuliner',
+    region: 'Banyumas',
+    tagline: 'Sang Mahkota Tempe Banyumas',
+    description:
+      'Ikon kuliner Banyumas berupa tempe yang digoreng setengah matang sehingga teksturnya lembek dan tidak kering — beda dari tempe goreng biasa. Warisan kuliner ikonik resmi.',
+    ticket: 'Rp2.000 – Rp3.000 per potong',
+    hours: 'Sepanjang hari',
+    highlights: ['Setengah matang khas', 'Saus kecap rawit', 'Cocok teh hangat', 'Oleh-oleh wajib'],
+    image: 'https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=1200&q=80',
+  },
+  {
+    id: 'sroto-sokaraja',
+    name: 'Sroto Sokaraja',
+    category: 'kuliner',
+    region: 'Banyumas',
+    tagline: 'Soto Sambal Kacang Beda Sendiri',
+    description:
+      'Soto khas Sokaraja, Banyumas, dengan keunikan: sambal kacang dan ketupat (bukan nasi/soun seperti soto lain). Diperkenalkan pedagang Tionghoa abad ke-18. Legenda: Raja Soto H. Suradi (sejak 1978, langganan SBY).',
+    ticket: 'Rp15.000 – Rp25.000 / porsi',
+    hours: '07.00 – 21.00',
+    highlights: ['Sambal kacang khas', 'Ketupat', 'Krupuk warna-warni', 'Raja Soto H. Suradi sejak 1978'],
+    image: 'https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=1200&q=80',
+  },
+  {
+    id: 'getuk-goreng',
+    name: 'Getuk Goreng Sokaraja',
+    category: 'kuliner',
+    region: 'Banyumas',
+    tagline: 'Manis Legit Khas Sokaraja',
+    description:
+      'Makanan khas Sokaraja dari singkong (ketela pohon) dan gula jawa. Terkenal karena rasa manis legit dan tekstur khas hasil proses penggorengan.',
+    ticket: 'Rp25.000 – Rp40.000 / kotak',
+    hours: '07.00 – 20.00',
+    highlights: ['Manis legit gula jawa', 'Tekstur unik', 'Oleh-oleh ikonik', 'Tahan beberapa hari'],
+    image: 'https://images.unsplash.com/photo-1551024506-0bccd828d307?w=1200&q=80',
+  },
+  {
+    id: 'nopia-mino',
+    name: 'Nopia & Mino',
+    category: 'kuliner',
+    region: 'Banyumas',
+    tagline: 'Camilan Kuno Berusia Ratusan Tahun',
+    description:
+      'Kue manis khas Banyumas berisi gula merah/jawa, dipanggang dalam tungku tradisional. Versi mini bernama "Mino" populer sebagai oleh-oleh.',
+    ticket: 'Rp20.000 – Rp35.000 / pak',
+    hours: '08.00 – 20.00',
+    highlights: ['Tungku tradisional', 'Isi gula merah', 'Versi Mino mini', 'Oleh-oleh tahan lama'],
+    image: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?w=1200&q=80',
+  },
+  {
+    id: 'brekecek',
+    name: 'Brekecek Pathak Jahan',
+    category: 'kuliner',
+    region: 'Cilacap',
+    tagline: 'Kepala Ikan Pedas Khas Pesisir',
+    description:
+      'Hidangan kepala (pathak) ikan jahan dimasak dengan bumbu pedas-gurih khas pesisir Cilacap. Varian Brekecek Manyung menggunakan ikan manyung. Wajib coba bagi pecinta seafood pedas.',
+    ticket: 'Rp30.000 – Rp60.000 / porsi',
+    hours: '10.00 – 22.00',
+    highlights: ['Bumbu pedas-gurih', 'Khas pesisir', 'Versi manyung tersedia', 'Best dengan nasi panas'],
+    image: 'https://images.unsplash.com/photo-1565299507177-b0ac66763828?w=1200&q=80',
+    trending: true,
+  },
+  {
+    id: 'tempe-dages',
+    name: 'Tempe Dages',
+    category: 'kuliner',
+    region: 'Cilacap',
+    tagline: 'Tempe Ampas Tahu Fermentasi',
+    description:
+      'Tempe khas Cilacap dari ampas tahu yang difermentasi. Sering ditumis sebagai sayur khas. Kuliner rakyat yang kaya cita rasa.',
+    ticket: 'Rp5.000 – Rp10.000',
+    hours: 'Sepanjang hari',
+    highlights: ['Fermentasi ampas tahu', 'Lauk rumahan', 'Ditumis pedas', 'Kuliner otentik'],
+    image: 'https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=1200&q=80',
+    hiddenGem: true,
+  },
+  {
+    id: 'sate-blater',
+    name: 'Sate Blater',
+    category: 'kuliner',
+    region: 'Purbalingga',
+    tagline: 'Sate Khas Desa Blater',
+    description:
+      'Sate khas Desa Blater, Purbalingga. Salah satu legenda kulinernya: Sate Blater Pak Indra. Bumbu kacang pekat dan daging empuk juicy.',
+    ticket: 'Rp25.000 – Rp35.000 / porsi',
+    hours: '10.00 – 21.00',
+    highlights: ['Bumbu kacang pekat', 'Daging empuk', 'Legenda Pak Indra', 'Lalapan segar'],
+    image: 'https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?w=1200&q=80',
+  },
+  {
+    id: 'permen-davos',
+    name: 'Permen Davos',
+    category: 'kuliner',
+    region: 'Purbalingga',
+    tagline: 'Permen Legendaris Sejak 1931',
+    description:
+      'Permen mint legendaris asli Purbalingga, oleh-oleh ikonik. Bersama Kue Nopia dan Jipang Kacang Merah menjadi trio oleh-oleh wajib Purbalingga.',
+    ticket: 'Rp10.000 – Rp20.000 / pak',
+    hours: 'Toko oleh-oleh',
+    highlights: ['Sejak 1931', 'Sensasi mint', 'Oleh-oleh ikonik', 'Kemasan retro klasik'],
+    image: 'https://images.unsplash.com/photo-1582058091505-f87a2e55a40f?w=1200&q=80',
+  },
+  {
+    id: 'sroto-klamud',
+    name: 'Sroto Klamud',
+    category: 'kuliner',
+    region: 'Purbalingga',
+    tagline: 'Sroto Disajikan dalam Kelapa Muda',
+    description:
+      'Varian sroto unik khas Purbalingga yang disajikan dalam batok kelapa muda (klamud). Aromanya wangi kelapa segar berpadu kuah kacang.',
+    ticket: 'Rp20.000 – Rp30.000 / porsi',
+    hours: '08.00 – 17.00',
+    highlights: ['Disajikan dalam kelapa muda', 'Aroma kelapa khas', 'Kuah sambal kacang', 'Unik & instagrammable'],
+    image: 'https://images.unsplash.com/photo-1570554886111-e80fcca6a029?w=1200&q=80',
+    trending: true,
+  },
+  {
+    id: 'keripik-salak',
+    name: 'Keripik Salak Banjarnegara',
+    category: 'kuliner',
+    region: 'Banjarnegara',
+    tagline: 'Oleh-oleh Tahan Berbulan-bulan',
+    description:
+      'Keripik salak khas Banjarnegara, salah satu oleh-oleh tahan lama berbulan-bulan. Renyah, manis-asam, dan jadi camilan favorit.',
+    ticket: 'Rp25.000 – Rp40.000 / pak',
+    hours: 'Toko oleh-oleh',
+    highlights: ['Tahan berbulan-bulan', 'Manis-asam khas salak', 'Renyah', 'Oleh-oleh ringan'],
+    image: 'https://images.unsplash.com/photo-1505252585461-04db1eb84625?w=1200&q=80',
+  },
+  {
+    id: 'lanting',
+    name: 'Lanting Kebumen',
+    category: 'kuliner',
+    region: 'Kebumen',
+    tagline: 'Camilan Singkong Renyah',
+    description:
+      'Camilan khas Kebumen berbentuk angka 8 atau lingkaran kecil dari singkong, dengan tekstur sangat renyah. Aneka rasa: original, pedas, keju.',
+    ticket: 'Rp15.000 – Rp25.000 / pak',
+    hours: 'Toko oleh-oleh',
+    highlights: ['Bentuk angka 8 unik', 'Tekstur renyah', 'Aneka rasa', 'Oleh-oleh khas Kebumen'],
+    image: 'https://images.unsplash.com/photo-1599490659213-e2b9527bd087?w=1200&q=80',
+  },
+]
+
+export const itineraries = [
+  {
+    id: 'one-day',
+    duration: '1 Hari',
+    theme: 'Quick Heritage & Healing',
+    icon: '⚡',
+    description:
+      'One day trip Purwokerto–Baturraden. Sempurna untuk yang transit di Stasiun Purwokerto.',
+    schedule: [
+      { time: '06.00', activity: 'Sarapan Sroto Sokaraja H. Suradi' },
+      { time: '08.00 – 11.00', activity: 'Lokawisata Baturraden + pancuran 7 + air panas' },
+      { time: '11.30 – 13.00', activity: 'Mendoan + nasi rames di kawasan Baturraden, lanjut Telaga Sunyi' },
+      { time: '13.30 – 15.30', activity: 'Curug Telu (3 air terjun, 1 tiket)' },
+      { time: '16.00 – 17.30', activity: 'Belanja Getuk Goreng + Nopia di Sokaraja' },
+      { time: '18.00', activity: 'Kembali ke Stasiun Purwokerto' },
+    ],
+  },
+  {
+    id: 'weekend',
+    duration: '2-3 Hari (Weekend)',
+    theme: 'Pesisir + Pegunungan',
+    icon: '🌊',
+    description:
+      'Kombinasi pantai Cilacap, hutan Banyumas, dan waterpark Purbalingga.',
+    schedule: [
+      { time: 'Hari 1 — Cilacap', activity: 'Pantai Teluk Penyu → Benteng Pendem → Nusakambangan → Sunset Widarapayung → Brekecek malam' },
+      { time: 'Hari 2 — Banyumas', activity: 'Curug Cipendok → Sroto Sokaraja → Curug Jenggala → New Small World → Bobocabin Baturraden' },
+      { time: 'Hari 3 — Purbalingga', activity: 'Owabong → Sanggaluri Park → Goa Lawa → Permen Davos → Bandara JB Soedirman' },
+    ],
+  },
+  {
+    id: 'long-weekend',
+    duration: '4 Hari (Liburan Panjang)',
+    theme: 'Alam + Budaya',
+    icon: '🏔️',
+    description:
+      'Eksplorasi mendalam pegunungan Banyumas hingga Dataran Tinggi Dieng dan pantai Kebumen.',
+    schedule: [
+      { time: 'Hari 1', activity: 'Banyumas: Lokawisata Baturraden + Telaga Sunyi + Desa Ketenger' },
+      { time: 'Hari 2', activity: 'Purbalingga & Banjarnegara: Owabong + Goa Lawa, lanjut Dieng' },
+      { time: 'Hari 3', activity: 'Dieng: Sunrise Sikunir → Telaga Warna → Kawah Sikidang → Candi Arjuna → Curug Sikopel' },
+      { time: 'Hari 4', activity: 'Banjarnegara → Kebumen: Arung Jeram Serayu + Goa Jatijajar + Sunset Pantai Menganti' },
+    ],
+  },
+  {
+    id: 'grand-tour',
+    duration: '7 Hari (Grand Tour)',
+    theme: 'Grand Tour Barlingmascakeb',
+    icon: '🌄',
+    description:
+      'Grand Tour menjelajahi seluruh wilayah Barlingmascakeb dari pantai hingga puncak Slamet/Dieng.',
+    schedule: [
+      { time: 'Hari 1', activity: 'Cilacap: Teluk Penyu, Benteng Pendem, Nusakambangan' },
+      { time: 'Hari 2', activity: 'Cilacap → Kebumen: Pantai Sodong, Goa Petruk, Pantai Menganti' },
+      { time: 'Hari 3', activity: 'Kebumen → Banyumas: Goa Jatijajar, masuk Purwokerto' },
+      { time: 'Hari 4', activity: 'Banyumas: Baturraden, Telaga Sunyi, Curug Jenggala' },
+      { time: 'Hari 5', activity: 'Purbalingga: Owabong, Sanggaluri, Goa Lawa' },
+      { time: 'Hari 6', activity: 'Banjarnegara/Dieng: Telaga Warna, Sikunir sunrise, Curug Sikopel' },
+      { time: 'Hari 7', activity: 'Banjarnegara → Pulang: Arung jeram Serayu + belanja keripik salak' },
+    ],
+  },
+]
+
+export const tipsBudget = {
+  budgetPerDay: 'Rp260.000 – Rp485.000',
+  components: [
+    { item: 'Penginapan (RedDoorz / Hotel Anita)', cost: 'Rp150.000 – Rp250.000' },
+    { item: 'Tiket masuk wisata (rata-rata)', cost: 'Rp10.000 – Rp35.000' },
+    { item: 'Makan 3x', cost: 'Rp50.000 – Rp100.000' },
+    { item: 'Transportasi lokal (motor sewa / Trans Banyumas)', cost: 'Rp50.000 – Rp100.000' },
+  ],
+  tips: [
+    'Sewa motor di Purwokerto adalah cara paling efisien menjangkau Baturraden, curug, dan area pegunungan.',
+    'Manfaatkan Trans Banyumas yang sudah terintegrasi dengan Stasiun Purwokerto.',
+    'Bawa jaket tebal untuk Dieng/Sikunir/pendakian Slamet — suhu bisa di bawah 10°C.',
+    'Booking penginapan H-7 saat libur sekolah & Lebaran karena okupansi sangat padat.',
+    'Cek status pendakian Gunung Slamet via @slametviabambangan_official sebelum berangkat.',
+    'Gunakan uang tunai di destinasi pelosok karena akses ATM/QRIS terbatas.',
+  ],
+  bestTime: [
+    { period: 'Mei – September', note: 'Musim kemarau — ideal untuk pendakian, Dieng, & pantai' },
+    { period: '28–30 Agustus 2026', note: 'Dieng Culture Festival XVI' },
+    { period: 'Desember – awal Januari', note: 'Tarif spesial Baturraden + Nataru di Teluk Penyu' },
+  ],
+  transportHubs: [
+    { name: 'Stasiun Purwokerto', note: 'Gerbang utama kereta api jalur Cirebon–Kroya, terintegrasi Trans Banyumas' },
+    { name: 'Bandara JB Soedirman (PWL)', note: 'Bandara komersial Purbalingga, dikelola PT Angkasa Pura' },
+    { name: 'Jalan Pansela (Pantai Selatan)', note: 'Jalan nasional Cilacap–Kebumen' },
+  ],
+}
